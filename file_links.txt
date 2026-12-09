@@ -1,4 +1,5 @@
-ok these are the links:
+can you run a daylight analysis with the following data?
+
 scene.json
 https://github.com/nirvik00/RapidAnalysisInputs/blob/master/scene.json
 
